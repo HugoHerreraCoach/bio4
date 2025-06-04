@@ -1,0 +1,21 @@
+{
+  "name": "Hugo Herrera Coach - Links",
+  "short_name": "Hugo Herrera",
+  "description": "Coach en Ventas y Creador de Estrategias Comerciales",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/hugo-400x400.jpg",
+      "sizes": "400x400",
+      "type": "image/jpeg",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "es",
+  "dir": "ltr"
+}
